@@ -220,15 +220,15 @@ const CONFIG = {
     },
     {
       name: 'Angelle Flores',
-      title: 'Admin Assistant',
-      focus: 'Referrals, general admin inquiries, documents manager',
+      title: 'Recruitment Coordinator',
+      focus: 'Recruitment concerns, referrals, general admin inquiries',
       phone: '(415) 294-1081',
       email: 'hello@togetherhomecare.org'
     },
     {
       name: 'Jexter Demerin',
-      title: 'Computer Systems Designer / Recruitment Coordinator',
-      focus: 'Recruitment concerns, service brochures, company announcements',
+      title: 'Computer Systems Designer / Application Coordinator',
+      focus: 'Family portal and app support, service brochures, company announcements',
       phone: '(510) 214-3084',
       email: 'jexter@togetherhomecare.org'
     }
